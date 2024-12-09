@@ -12,4 +12,3 @@ SL.NO | QUESTION                 | ANSWER               | OBJECTIVES |FUNCTION |
       |                          |                      |            |         |             |
       |                          |                      |            |         |             |
 
-![image](https://github.com/user-attachments/assets/49ba57a3-b6f4-4a4c-b812-dba9d8eb7dd7)
