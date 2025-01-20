@@ -12,3 +12,84 @@ SL.NO | QUESTION                 | ANSWER               | OBJECTIVES |FUNCTION |
       |                          |                      |            |         |             |
       |                          |                      |            |         |             |
 
+## 3.1 Questions and Answers
+---
+
+| Questions                                     | Answers                                      | Objective | Function | Constraint |
+|-----------------------------------------------|----------------------------------------------|-----------|----------|------------|
+| Is the bot be automatic?                      | it should be semi-automatic                  | yes       |          | yes        |
+| how much should be the weight of the bot?     | under 1.5 kilogram                             |           |          | yes        |
+| how the bot should look like?                 | aesthetically pleasing                       | yes       |          |            |
+| portability of the bot                        | yes                                          | yes       |          |            |
+| how should be the handling of the bot?        | the handling should be as easy as possible   |           | yes       |            |
+| source of power supply                        | electricity                                  |           | yes       |            |
+| is there should be any indicator?             | no                                           |           |          |            |
+| durability of the bot                         | yes it should be highly durable              | yes       |          | yes        |
+| what should be the budget of the bot?         | under 4000                                   |           |          | yes        |
+| what should be the dimension of the bot       | 20cm * 14cm                                      |           |          | yes        |
+| direction of movement of the bot              | horizontal and vertical                      |           | yes       | yes        |
+| what is the process to play the tune?         | by hitting the keys of the piano             |           | yes       |            |
+
+---
+
+## 3.2 Basic survey and Requirements
+---
+Sl. No | Observation from Surveys | Requirements
+-- | -- | --
+1 | Weight of Machine | It should be easy to transport and portable
+2 | No of operations | The machine should work fine for at least ~8 to 10 attempts
+3 | Cost | The budget of the machine should be minimum
+4 | No of tones played | The machine should play 1 tone per sec
+5 | Materials to be used | light weight materials should be used to build the machine
+
+
+### 3.3 problem definition
+---
+### Identifying Client's Objectives.
+---
+
+Sl. No | Objectives
+-- | --
+01 | Machine should be easy to handle.
+02 | Machine should be durable.
+03 | Machine should be user friendly.
+04 | Machine should be portable.
+05 | Machine should play the Piano.
+---
+
+Problem Definition version 1.1
+--
+design a semi-automatic musical bot, aesthetically pleasing, user friendly, portable and easy to handle.
+---
+### Identifying Client's Constraints.
+---
+
+Sl. No | Constraints
+-- | --
+01 | Machine should be less than 1.5kg.
+02 | Dimension~ 20cm x 14cm x 10cm
+03 | Machine should play at least 1 tune per seconds.
+04 | different notes Piano should be played.
+05 | Machine should use 1 mallet at a time.
+06 | The machine should work for ~1 hour continuously.
+07 | Cost of the machine should be within Rs.4000
+---
+
+Problem Definition version 1.2
+--
+design a semi-automatic musical bot, aesthetically pleasing, user friendly, portable and easy to handle, which should be built under 4K,weights less than 1.5 kilogram and of size 20cm * 14cm.
+---
+### Identifying Client's functions.
+---
+
+Sl. No | Functions
+-- | --
+01 | Should play good Melody, Rhythm.
+02 | Should play different tones.
+03| should move in longitudinal and cross feed direction.
+---
+
+Problem Definition version 1.3
+--
+design a semi-automatic musical bot, aesthetically pleasing, user friendly, portable and easy to handle, which should be built under 4K,weights less than 1.5 kilogram and of size 20cm * 14cm ,which should do the process of hitting the keys of the piano along with the movement of frame.
+---
