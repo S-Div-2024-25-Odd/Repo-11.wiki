@@ -11,3 +11,104 @@ SL.NO | QUESTION                 | ANSWER               | OBJECTIVES |FUNCTION |
       |or portable               | portable             |            |         |             |
       |                          |                      |            |         |             |
       |                          |                      |            |         |             |
+Questions
+
+Answers
+
+Objective
+
+Function
+
+Constraint |
+
+Is the bot be automatic?
+
+| how much should be the weight of the bot?
+
+how the bot should look like?
+
+portability of the bot
+
+how should be the handling of the bot?
+
+source of power supply
+
+is there should be any indicator?
+
+durability of the bot
+
+what should be the budget of the bot?
+
+what should be the dimension of the bot
+
+direction of movement of the bot
+
+I what is the process to play the tune?
+
+it should be semi-automatic
+
+under 1.5 kilogram
+
+| aesthetically pleasing
+
+yes
+
+the handling should be as easy as possible |
+
+20cm 14cm
+
+I by hitting the keys of the piano
+
+yes
+
+yes
+
+yes
+
+yes
+
+yes
+
+yes
+
+1
+
+1
+
+| electricity
+
+yes
+
+1
+
+no
+
+1
+
+yes it should be highly durable
+
+yes
+
+yes
+
+under 4000
+
+yes
+
+1
+
+1
+
+yes
+
+1
+
+horizontal and vertical
+
+yes
+
+| yes
+
+1
+
+yes
